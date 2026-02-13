@@ -1,6 +1,6 @@
 variable "ami_id" {
     type = string
-    default = "ami-0b4f379183e5706b9"
+    default =
 }
 
 variable "instance_names"{
@@ -16,4 +16,4 @@ variable "zone_id" {
 variable "domain_name" {
     type = string
     default = "sudhaaru676.online"
-}
+} 
